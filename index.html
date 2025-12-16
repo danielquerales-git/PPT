@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.compat.css"
+    />
+  </head>
+  <body class="min-h-screen bg-gray-100">
+    <header class="flex items-center justify-center p-4 bg-gray-800 text-white">
+      <h1 class="text-1xl">GAME: PIEDRA, PAPEL O TIJERA</h1>
+    </header>
+    <main class="p-4 flex items-center justify-center flex-col">
+      <div>
+        <h2 class="text-1xl rounded-xl animate__animated animate-backInLeft">
+          ESCOGE TU MOVIMIENTO
+        </h2>
+      </div>
+      <div
+        class="flex items-center justify-center shadow-xl rounded-xl bg-gray-100"
+      >
+        <div class="flex flex-col items-center">
+          <p>piedra</p>
+          <button
+            id="piedra"
+            class="rounded-xl hover:bg-gray-200 cursor-pointer"
+          >
+            <img src="./assets/multimedia/icons8-roca-100.png" alt="" />
+          </button>
+        </div>
+        <div class="flex flex-col items-center">
+          <p>papel</p>
+          <button id="papel" class="rounded hover:bg-gray-200 cursor-pointer">
+            <img src="./assets/multimedia/papel nuevo.png" alt="" />
+          </button>
+        </div>
+        <div class="flex flex-col items-center">
+          <p>tijera</p>
+          <button
+            id="tijera"
+            class="rounded hover:bg-gray-200 cursor-pointer"
+          >
+            <img src="./assets/multimedia/nuevas tijeras.png" alt="" />
+          </button>
+        </div>
+      </div>
+      <div class="flex pt-4 pb-2">
+        <h2 class="font-bold text-1xl l">RESULTADO DE RONDA</h2>
+      </div>
+      <div class="flex gap-20">
+        <h2
+          id="resultadoUsuario"
+          class="p-2 rounded bg-gray-100  shadow-xl text-sm"
+        >
+          USUARIO
+        </h2>
+        <h2
+          id="resultadoMaquina"
+          class="p-2 rounded bg-gray-100 shadow-xl text-sm"
+        >
+          MAQUINA
+        </h2>
+      </div>
+      <div class="pt-4">
+        <h2 class="font-bold pt-4 text-1xl l">ESTADISTICAS</h2>
+      </div>
+      <div class="flex flex-col p-4 shadow-lg rounded-xl">
+        <h2 id="rounds" class="font-semibold">RONDAS</h2>
+        <h2 id="victorias" class="font-semibold">VICTORIAS</h2>
+        <h2 id="derrotas" class="font-semibold">DERROTAS</h2>
+        <h2 id="empates" class="font-semibold">EMPATES</h2>
+        <button
+          id="nuevoJuego"
+          class="bg-green-400 px-4 py-2 m-2 rounded-xl hover:bg-green-500 cursor-pointer"
+        >
+          Nuevo juego
+        </button>
+      </div>
+      <div class="pt-4">
+        <h2 class="font-bold pt-4 text-1xl l">HISTORIAL (5 rondas)</h2>
+      </div>
+      <div
+        class="flex flex-col p-4 shadow-lg rounded-xl w-full max-w-md bg-white"
+        id="historyContainer"
+      >
+        <ul id="historyList" class="list-disc pl-4 text-sm"></ul>
+      </div>
+    </main>
+    <script src="./ppt-game.js"></script>
+  </body>
+</html>
